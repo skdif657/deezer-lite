@@ -65,7 +65,7 @@ echo "[3/3] Creating desktop launcher..."
 mkdir -p ~/.local/share/applications
 cat > ~/.local/share/applications/deezer-lite.desktop << EOF
 [Desktop Entry]
-Name=Deezer Premium Lite
+Name=Deezer Lite
 Comment=Lightweight Deezer player with premium unlocked
 Exec=$(pwd)/main.py
 Icon=audio-x-generic
