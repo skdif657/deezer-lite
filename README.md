@@ -1,4 +1,4 @@
-# Deezer Premium Lite
+# Deezer Lite
 
 A small Linux desktop player for Deezer, written in Python with a GTK3 window. You log in with the session cookie from your own Deezer account, search for songs, open your playlists, and play them. It is an unofficial client and has no connection to Deezer.
 
