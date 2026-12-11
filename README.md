@@ -8,7 +8,7 @@ A small Linux desktop player for Deezer, written in Python with a GTK3 window. Y
 - GTK3 and its Python bindings (`python3-gi`, `gir1.2-gtk-3.0` on Debian and Ubuntu)
 - `mpv`, which plays the audio
 - The Python package in `requirements.txt` (`pycryptodomex`)
-- A Deezer account
+- A Deezer account (free/premium, both work without ads)
 
 ## Transparency Disclosure
 
