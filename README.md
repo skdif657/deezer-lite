@@ -128,7 +128,6 @@ Errors open a dialog with the message. The text is selectable, and a Copy to Cli
 3. Playing a track. The app asks the gateway for a stream URL and a track token, then downloads the audio. Deezer encrypts every third 2048-byte block of the file, so the app decrypts those blocks with a Blowfish key derived from the track ID.
 4. Audio output. The decrypted data is piped into an `mpv` process. The app talks to `mpv` through a local socket in `/tmp` to pause, resume, seek and change the volume, and to read the playback position.
 5. Autoplay. When the download finishes, the app closes `mpv`'s input. `mpv` plays what it has buffered and exits, and that exit is the signal that the song is over. The app then plays the next queue entry, repeats the track, or stops, depending on the repeat setting. If the download is cut short or `mpv` cannot play the data, the song counts as failed and the app skips to the next one. Pausing and seeking never trigger a track change, because the app does not guess from the playback position.
-6. Threads. Network requests run on background threads. Window updates always happen on the main GTK thread, which is what keeps the interface from freezing or crashing.
 
 ## Files
 
