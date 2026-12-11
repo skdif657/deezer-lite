@@ -1,7 +1,7 @@
 #!/bin/bash
 set -e
 
-echo "=== Deezer Premium Lite Installer ==="
+echo "=== Deezer Lite Installer ==="
 echo
 
 # Detect package manager
